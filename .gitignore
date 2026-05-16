@@ -1,0 +1,17 @@
+# Virtual Environment (is ki wajah se size bada ho raha tha)
+.venv/
+venv/
+env/
+ENV/
+
+# Database (local testing data ko rokne ke liye)
+db.sqlite3
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Media files (agar patients/doctors ki koi images upload ki hain)
+media/
